@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zariyaa| Modern Women's Fashion Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="top-bar">FREE EXPRESS SHIPPING ON ORDERS ABOVE RS. 1,999 | FESTIVE &amp; WORKWEAR EDIT</div>
+
+  <header>
+    <div class="nav-wrap">
+      <a href="#home" class="brand-logo">AURA ATELIER</a>
+      <nav class="nav-links">
+        <a href="#index.html">Home</a>
+        <a href="#shop-look">Shop The Look</a>
+        <a href="catalog.html">Catalog</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <input type="text" id="searchInput" class="search-input" placeholder="Search outfits, bags..." onkeyup="searchProducts()" />
+        <button class="cart-trigger" onclick="openCart(true)">
+          Bag (<span id="cartBadge">0</span>)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  
+  <section class="container" id="shop-look">
+    <div class="sec-head">
+      <h2>Shop The Look</h2>
+      <p>Click on any model to view &amp; add her outfit, jewellery, potali bag &amp; footwear</p>
+    </div>
+
+    <div class="stl-box">
+      <div class="stl-carousel-col">
+        <div class="stl-stage" id="stlStage">
+          <button class="nav-arrow arrow-left" onclick="slideLook(-1)">&#10094;</button>
+          <button class="nav-arrow arrow-right" onclick="slideLook(1)">&#10095;</button>
+        </div>
+        <div class="stl-dots" id="stlDots"></div>
+      </div>
+
+      <div class="stl-grid" id="stlProducts"></div>
+    </div>
+  </section>
+
+  
+
+  <div class="backdrop" id="backdrop" onclick="openCart(false)"></div>
+  <aside class="drawer" id="cartDrawer">
+    <div class="drawer-head">
+      <h3>Shopping Bag</h3>
+      <button class="close-drawer" onclick="openCart(false)">&times;</button>
+    </div>
+    <div class="drawer-body" id="cartList"></div>
+    <div class="drawer-foot">
+      <div class="subtotal-line">
+        <span>Total Amount</span>
+        <span id="cartTotal">Rs. 0.00</span>
+      </div>
+      <button class="btn-cart" onclick="placeOrder()">Checkout Now</button>
+    </div>
+  </aside>
+
+  <div class="toast-msg" id="toast">Added to bag!</div>
+
+  <footer id="contact">
+    <div class="footer-cols">
+      <div>
+        <h3>AURA ATELIER</h3>
+        <p>Modern women's fashion destination blending contemporary silhouettes with timeless festive style.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#shop-look">Shop The Look</a>
+        <a href="#catalog">All Products</a>
+      </div>
+      <div>
+        <h4>Contact Us</h4>
+        <p>care@auraatelier.in</p>
+        <p>+91 98765 43210</p>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; 2026 AURA ATELIER. All Rights Reserved.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
